@@ -35,4 +35,4 @@ async function deleteMyAccount(req, res) {
   }
 }
 
-module.exports = { deleteMyAccount };
+module.export = { deleteMyAccount };

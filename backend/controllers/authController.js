@@ -42,4 +42,4 @@ async function register(req, res) {
 	}
 }
 
-module.exports = { register };
+module.export = { register };
